@@ -1,0 +1,82 @@
+VIPIN KUMAR
+
+Email: vipinkumar01695@gmail.com
+Phone: +91 9193002872
+Location: Uttar Pradesh, India
+
+----------------------------------------
+CAREER OBJECTIVE
+----------------------------------------
+
+Motivated and enthusiastic Electrical Engineering student with a strong interest in Web Development and Software Engineering. Seeking opportunities to apply technical skills and gain industry experience.
+
+----------------------------------------
+EDUCATION
+----------------------------------------
+
+Bachelor of Technology (B.Tech)
+[NIT Patna]
+Expected Graduation: 2028
+
+----------------------------------------
+TECHNICAL SKILLS
+----------------------------------------
+
+Languages:
+- HTML
+- CSS
+- JavaScript
+
+Tools:
+- Git
+- GitHub
+- VS Code
+
+Currently Learning:
+- React.js
+- Node.js
+
+----------------------------------------
+PROJECTS
+----------------------------------------
+
+1. Spotify Clone
+   - Built using HTML, CSS and JavaScript
+   - Features play/pause, next/previous, seekbar
+
+2. Personal Portfolio Website
+   - Responsive design
+   - Sidebar navigation
+   - Multiple pages (Home, Intro, Services, Contact)
+
+----------------------------------------
+STRENGTHS
+----------------------------------------
+
+- Quick Learner
+- Problem Solving
+- Teamwork
+- Communication Skills
+
+----------------------------------------
+LANGUAGES
+----------------------------------------
+
+- Hindi
+- English
+
+----------------------------------------
+HOBBIES
+----------------------------------------
+
+- Football
+- Learning New Technologies
+- Traveling
+
+----------------------------------------
+DECLARATION
+----------------------------------------
+
+I hereby declare that the above information is true to the best of my knowledge.
+
+Vipin Kumar
